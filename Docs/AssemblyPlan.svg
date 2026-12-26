@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1648" height="810" viewBox="0 0 1648 810">
+<title>AGV 조립동 48 × 16 m · 양측 로봇 배치</title>
+<defs>
+<pattern id="grid" width="32" height="32" x="56" y="128" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#273c4c"/></pattern>
+<pattern id="roller" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="6" height="10" fill="#7791a4"/></pattern>
+<style>text{font:600 17px 'Malgun Gothic',sans-serif;fill:#edf5ff}.title{font-size:30px}.cyan{fill:#65dfdb}.gold{fill:#ffb45b}.mid{text-anchor:middle}.sm{font-size:14px}</style></defs>
+<rect width="1648" height="810" fill="#0d1a27"/>
+<text x="56" y="54" class="title">AGV 조립동　/　양측 로봇 배치</text><text x="56" y="96" class="cyan">48 × 16 m　　768 m²　　1칸 1 m　　북 ↑</text>
+<text x="1592" y="60" text-anchor="end" class="gold">FACTORY OPERATOR　 /　 03</text>
+<rect x="56" y="128" width="1536" height="512" fill="url(#grid)" stroke="#9db1c5" stroke-width="3"/>
+<rect x="76" y="156" width="108" height="120" rx="6" fill="#294661"/><text x="130" y="222" class="mid">부품 창고</text>
+<rect x="230" y="170" width="1290" height="98" rx="38" stroke="#155756" stroke-width="50" fill="none"/>
+<rect x="230" y="170" width="1290" height="98" rx="38" stroke="#60d5ca" stroke-width="2" stroke-dasharray="8 7" fill="none"/>
+<text x="406" y="226" class="cyan mid">←　공용 물류 AGV × 3　→</text>
+<rect x="636" y="203" width="682" height="32" fill="#314d62" stroke="#8ba7b9"/>
+<text x="977" y="225" class="mid">C　 /　부품 컨테이너 공급　←</text>
+<path d="M636 235V268" stroke="#65dfdb" stroke-width="4"/>
+<text x="78" y="344" class="title">A</text>
+<rect x="171" y="308" width="535" height="218" fill="#f9af24" fill-opacity=".04" stroke="#dbac48" stroke-width="2" stroke-dasharray="9 4"/>
+<rect x="80" y="394" width="720" height="44" fill="url(#roller)"/>
+<rect x="80" y="392" width="92" height="48" rx="6" fill="#294661"/><text x="126" y="422" class="mid">투입</text><rect x="708" y="392" width="92" height="48" rx="6" fill="#294661"/><text x="754" y="422" class="mid">출하</text>
+<path d="M232 268V356" stroke="#61d5ca" stroke-width="16"/>
+<rect x="188" y="520" width="158" height="32" fill="#31557a"/><text x="267" y="542" class="mid sm">트레이 · 조작반</text>
+<rect x="235" y="397" width="90" height="38" rx="6" fill="#172c3f" stroke="#ffb45b"/><text x="280" y="422" class="mid">장착</text>
+<g id="A01"><circle cx="280" cy="368" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M280 368l-26 14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="280" cy="368" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="280" y="343" class="mid sm">A01</text></g><g id="A02"><circle cx="280" cy="464" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M280 464l26 -14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="280" cy="464" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="280" y="502" class="mid sm">A02</text></g><rect x="395" y="397" width="90" height="38" rx="6" fill="#172c3f" stroke="#ffb45b"/><text x="440" y="422" class="mid">체결</text>
+<g id="A03"><circle cx="440" cy="368" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M440 368l-26 14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="440" cy="368" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="440" y="343" class="mid sm">A03</text></g><g id="A04"><circle cx="440" cy="464" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M440 464l26 -14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="440" cy="464" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="440" y="502" class="mid sm">A04</text></g><rect x="555" y="397" width="90" height="38" rx="6" fill="#172c3f" stroke="#ffb45b"/><text x="600" y="422" class="mid">검사</text>
+<g id="A05"><circle cx="600" cy="368" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M600 368l-26 14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="600" cy="368" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="600" y="343" class="mid sm">A05</text></g><g id="A06"><circle cx="600" cy="464" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M600 464l26 -14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="600" cy="464" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="600" y="502" class="mid sm">A06</text></g>
+<path d="M360 416h18l-10 -8m10 8 -10 8 M520 416h18l-10 -8m10 8 -10 8" stroke="#fff" stroke-width="3" fill="none"/>
+<text x="846" y="344" class="title">B</text>
+<rect x="939" y="308" width="535" height="218" fill="#f9af24" fill-opacity=".04" stroke="#dbac48" stroke-width="2" stroke-dasharray="9 4"/>
+<rect x="848" y="394" width="720" height="44" fill="url(#roller)"/>
+<rect x="848" y="392" width="92" height="48" rx="6" fill="#294661"/><text x="894" y="422" class="mid">투입</text><rect x="1476" y="392" width="92" height="48" rx="6" fill="#294661"/><text x="1522" y="422" class="mid">출하</text>
+<path d="M1000 268V356" stroke="#61d5ca" stroke-width="16"/>
+<rect x="956" y="520" width="158" height="32" fill="#31557a"/><text x="1035" y="542" class="mid sm">트레이 · 조작반</text>
+<rect x="1003" y="397" width="90" height="38" rx="6" fill="#172c3f" stroke="#ffb45b"/><text x="1048" y="422" class="mid">장착</text>
+<g id="B01"><circle cx="1048" cy="368" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M1048 368l-26 14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="1048" cy="368" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="1048" y="343" class="mid sm">B01</text></g><g id="B02"><circle cx="1048" cy="464" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M1048 464l26 -14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="1048" cy="464" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="1048" y="502" class="mid sm">B02</text></g><rect x="1163" y="397" width="90" height="38" rx="6" fill="#172c3f" stroke="#ffb45b"/><text x="1208" y="422" class="mid">체결</text>
+<g id="B03"><circle cx="1208" cy="368" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M1208 368l-26 14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="1208" cy="368" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="1208" y="343" class="mid sm">B03</text></g><g id="B04"><circle cx="1208" cy="464" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M1208 464l26 -14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="1208" cy="464" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="1208" y="502" class="mid sm">B04</text></g><rect x="1323" y="397" width="90" height="38" rx="6" fill="#172c3f" stroke="#ffb45b"/><text x="1368" y="422" class="mid">검사</text>
+<g id="B05"><circle cx="1368" cy="368" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M1368 368l-26 14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="1368" cy="368" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="1368" y="343" class="mid sm">B05</text></g><g id="B06"><circle cx="1368" cy="464" r="70.4" stroke="#ea913e" stroke-opacity=".55" stroke-dasharray="4 5" fill="none"/><path d="M1368 464l26 -14" stroke="#ff812b" stroke-width="10" stroke-linecap="round"/><circle cx="1368" cy="464" r="16" fill="#ed7019" stroke="#ffc581" stroke-width="2"/><text x="1368" y="502" class="mid sm">B06</text></g>
+<path d="M1128 416h18l-10 -8m10 8 -10 8 M1288 416h18l-10 -8m10 8 -10 8" stroke="#fff" stroke-width="3" fill="none"/>
+<rect x="76" y="535" width="144" height="87" rx="5" fill="#294661"/><text x="148" y="585" class="mid">중앙 관제실</text>
+<path d="M220 582H1550" stroke="#22456b" stroke-width="44"/>
+<text x="824" y="588" class="mid">현장 보행로　 /　양쪽 라인 조작반 연결</text>
+<text x="56" y="692" class="gold">01 · 02　배터리 장착 + 위치 확인</text>
+<text x="608" y="692" class="gold">03 · 04　커버 배치 + 체결</text>
+<text x="1110" y="692" class="gold">05 · 06　외관 검사 + 전원 시험</text>
+<text x="56" y="752">주황 점선은 가정한 수평 반경 2.2 m　 /　마주 보는 팔의 작업 영역이 겹치므로 중앙 접근 순서를 제어한다.</text>
+</svg>

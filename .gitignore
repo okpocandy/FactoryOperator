@@ -33,6 +33,9 @@
 ExportedObj/
 .consulo/
 *.csproj
+!/Server/FactoryServer/FactoryServer.csproj
+/Server/**/bin/
+/Server/**/obj/
 *.unityproj
 *.sln
 *.suo
